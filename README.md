@@ -29,8 +29,7 @@ Kullanıcının girdiği bilgilere göre örnek ilaç kullanım saatleri oluştu
 ## Çalıştırma
 Terminal üzerinden aşağıdaki komut çalıştırılır:
 
-`python3 ilac_hatirlatici.py`
-
+`python3 ilac_hatirlatici-2.py`
 ## Yapay Zekâ Kullanımı
 Kod geliştirme ve açıklama aşamalarında ChatGPT desteğinden yararlanılmıştır.
 
